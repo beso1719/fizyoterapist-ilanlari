@@ -1,0 +1,353 @@
+[
+ {
+  "ad": "SANKO Üniversitesi Hastanesi",
+  "tur": "hastane",
+  "ilce": "",
+  "tel": "+903422115000",
+  "adres": "",
+  "basvuru": "https://kariyer.sanshine.com.tr/Hastane"
+ },
+ {
+  "ad": "Hatem Hastanesi",
+  "tur": "hastane",
+  "ilce": "",
+  "tel": "+903422201515",
+  "adres": "",
+  "basvuru": "https://ulakbel.hatemhastanesi.com.tr/WebBasvuru/hatem-is-basvuru"
+ },
+ {
+  "ad": "NCR International Hospital",
+  "tur": "hastane",
+  "ilce": "",
+  "tel": "4449930",
+  "adres": "",
+  "basvuru": "https://ncrhospital.com/en/about/career/general"
+ },
+ {
+  "ad": "Liv Hospital Gaziantep",
+  "tur": "hastane",
+  "ilce": "",
+  "tel": "4444548",
+  "adres": "",
+  "basvuru": "https://www.livhospital.com/insan-kaynaklari"
+ },
+ {
+  "ad": "Defa Life Hastanesi",
+  "tur": "hastane",
+  "ilce": "",
+  "tel": "+903423353332",
+  "adres": "",
+  "basvuru": "https://defalife.com.tr/kurumsal/insan-kaynaklari/"
+ },
+ {
+  "ad": "Özel Kemal Bayındır Hastanesi",
+  "tur": "hastane",
+  "ilce": "",
+  "tel": "+903423602707",
+  "adres": "",
+  "basvuru": "https://www.ozelkemalbayindir.com/kariyer"
+ },
+ {
+  "ad": "Düztepe Yaşam Hastanesi",
+  "tur": "hastane",
+  "ilce": "",
+  "tel": "+903422117777",
+  "adres": "",
+  "basvuru": "https://duztepeyasamhastanesi.com/icerik.php?b=kurumsal&s=insan-kaynaklari"
+ },
+ {
+  "ad": "Fizyomer Pilates ve Yoga Merkezi",
+  "tur": "pilates",
+  "ilce": "",
+  "tel": "+905311041222",
+  "adres": "",
+  "basvuru": "https://www.fizyomeryoga.com"
+ },
+ {
+  "ad": "Nizip Fonem",
+  "tur": "rehab",
+  "ilce": "Nizip",
+  "tel": "+903425180450",
+  "adres": "Mimar Sinan Mah. Merve Sk. No: 4 İç Kapı No: C Nizip / Gaziantep"
+ },
+ {
+  "ad": "Nizip Seçil",
+  "tur": "rehab",
+  "ilce": "Nizip",
+  "tel": "+903425171704",
+  "adres": "Cumhuriyet Mah. Enstütü Sk. No: 3 İç Kapı No: 1 Nizip / Gaziantep"
+ },
+ {
+  "ad": "Kudret",
+  "tur": "rehab",
+  "ilce": "İslahiye",
+  "tel": "+903428690245",
+  "adres": "Değirmencik Mah. Değirmencik Sk. No: 1 İslahiye / Gaziantep"
+ },
+ {
+  "ad": "Umudu Paylaş",
+  "tur": "rehab",
+  "ilce": "İslahiye",
+  "tel": "+903428626232",
+  "adres": "Atatürk Mah. Fatih Cad. No: 9 İç Kapı No: 1 İslahiye / Gaziantep"
+ },
+ {
+  "ad": "Beyaz Papatya",
+  "tur": "rehab",
+  "ilce": "Şahinbey",
+  "tel": "+903422322659",
+  "adres": "Bahçelievler Mah. Ferit Arsan Sk. Beyaz Papatya Rehabilitasyon Sitesi No: 17 İç Kapı No: 101 Şahinbey / Gaziantep"
+ },
+ {
+  "ad": "Doğal Denge",
+  "tur": "rehab",
+  "ilce": "Şahinbey",
+  "tel": "+903423394009",
+  "adres": "Konak Mah. Tırtılpaşa Cad. No: 1 İç Kapı No: 1 Şahinbey / Gaziantep"
+ },
+ {
+  "ad": "Gaziantep Doğuş",
+  "tur": "rehab",
+  "ilce": "Şahinbey",
+  "tel": "+903423363600",
+  "adres": "Binevler Mah. Şehit Emre Bakırcı Cad. Suriye Konsolosu Blok No: 25 İç Kapı No: 1 Şahinbey / Gaziantep"
+ },
+ {
+  "ad": "Gaziantep Empati",
+  "tur": "rehab",
+  "ilce": "Şahinbey",
+  "tel": "+903423363682",
+  "adres": "Öğretmenevleri Mah. Safi Erserim Sk. Terapiözel Eğ.vereh.merk Sitesi Lütfü Demir Blok No: 42 İç Kapı No: 1 Şahinbey / Gaziantep"
+ },
+ {
+  "ad": "Lider",
+  "tur": "rehab",
+  "ilce": "Şahinbey",
+  "tel": "+903423393546",
+  "adres": "Binevler Mah. 81044 Nolu Sk. Şafakcan Reh. Merkezi Sitesi Erdal Beyaz Blok No: 10 İç Kapı No: A Şahinbey / Gaziantep"
+ },
+ {
+  "ad": "Tek Uzmanlar",
+  "tur": "rehab",
+  "ilce": "Şahinbey",
+  "tel": "+903423395994",
+  "adres": "Kavaklı Mahallesi Mr.ayizli Sokak No:40 Şahinbey / gaziantep"
+ },
+ {
+  "ad": "Şahbikan",
+  "tur": "rehab",
+  "ilce": "Şahinbey",
+  "tel": "+903422202009",
+  "adres": "Bahçelievler Mah. Kaymakam İsmail Paşa Sk. İbrahim Şahbikan Sitesi No: 18 İç Kapı No: 1 Şahinbey / Gaziantep"
+ },
+ {
+  "ad": "Akyılmaz",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423300022",
+  "adres": ""
+ },
+ {
+  "ad": "Atlantis",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+905334833536",
+  "adres": ""
+ },
+ {
+  "ad": "Bir Birleşim",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423220717",
+  "adres": ""
+ },
+ {
+  "ad": "Bir Destek",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423215710",
+  "adres": ""
+ },
+ {
+  "ad": "Fizyomer",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+905327724417",
+  "adres": ""
+ },
+ {
+  "ad": "Gaziantep 4 Mevsim",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423200100",
+  "adres": ""
+ },
+ {
+  "ad": "Gaziantep Ayışığı",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423390027",
+  "adres": ""
+ },
+ {
+  "ad": "Gaziantep Büyükşehir",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423215522",
+  "adres": ""
+ },
+ {
+  "ad": "Gaziantep Değişim",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423390027",
+  "adres": ""
+ },
+ {
+  "ad": "Gaziantep Elele",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423360306",
+  "adres": ""
+ },
+ {
+  "ad": "Gaziantep Emek",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+905446080130",
+  "adres": ""
+ },
+ {
+  "ad": "Gaziantep Göksenin",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423212130",
+  "adres": ""
+ },
+ {
+  "ad": "Gaziantep Gören Eller",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+905332813001",
+  "adres": ""
+ },
+ {
+  "ad": "Gaziantep Rehber",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423212117",
+  "adres": ""
+ },
+ {
+  "ad": "Gaziantep Yakamoz",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423213033",
+  "adres": ""
+ },
+ {
+  "ad": "Görkem Çağ",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423216200",
+  "adres": ""
+ },
+ {
+  "ad": "Hep Gülümse",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423227004",
+  "adres": ""
+ },
+ {
+  "ad": "Hizmet",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423224434",
+  "adres": ""
+ },
+ {
+  "ad": "İlk Gizem",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423395555",
+  "adres": ""
+ },
+ {
+  "ad": "İlk Ses",
+  "tur": "rehab",
+  "ilce": "Şehitkamil",
+  "tel": "+903423212881",
+  "adres": ""
+ },
+ {
+  "ad": "Beyaz Akasya",
+  "tur": "rehab",
+  "ilce": "Araban",
+  "tel": "",
+  "adres": "Turgut Özal Mah. Gaziantep Cad. Ömeroğlu Apartmanı Sitesi No: 133 İç Kapı No: 1 Araban / Gaziantep"
+ },
+ {
+  "ad": "Nizip Gökkuşağı",
+  "tur": "rehab",
+  "ilce": "Nizip",
+  "tel": "",
+  "adres": "Fatih Sultan Mahallesi Dede Sokak No:43 Nizip / gaziantep"
+ },
+ {
+  "ad": "Nizip Uğur",
+  "tur": "rehab",
+  "ilce": "Nizip",
+  "tel": "",
+  "adres": "Atatürk Mah. Maruf Marufoğlu Cad. No: 6 İç Kapı No: A Nizip / Gaziantep"
+ },
+ {
+  "ad": "İyi Ki Varsın",
+  "tur": "rehab",
+  "ilce": "Nurdağı",
+  "tel": "",
+  "adres": "Fatih Mah. Yıldırım Beyazıt Cad. No: 12 Nurdağı / Gaziantep"
+ },
+ {
+  "ad": "Akdamar",
+  "tur": "rehab",
+  "ilce": "Şahinbey",
+  "tel": "",
+  "adres": "Kolejtepe Mah. İnönü Cad. Radyo Tek Sitesi No: 24 İç Kapı No: 1 Şahinbey / Gaziantep"
+ },
+ {
+  "ad": "Gaziantep Nar Tanesi",
+  "tur": "rehab",
+  "ilce": "Şahinbey",
+  "tel": "",
+  "adres": "Binevler Mahallesi 26 Nolu Sokak No:3"
+ },
+ {
+  "ad": "Nur",
+  "tur": "rehab",
+  "ilce": "Şahinbey",
+  "tel": "",
+  "adres": "Binevler Mah. 81031 Nolu Sk. Harun Yıldırım Sitesi No: 11 İç Kapı No: 2 Şahinbey / Gaziantep"
+ },
+ {
+  "ad": "Çağdaş Gökkuşağı",
+  "tur": "rehab",
+  "ilce": "Şahinbey",
+  "tel": "",
+  "adres": "Binevler Mahallesi 81070. Sokak No: 10 Şahinbey / Gaziantep"
+ },
+ {
+  "ad": "İkinci Evim",
+  "tur": "rehab",
+  "ilce": "Şahinbey",
+  "tel": "",
+  "adres": "23 Nisan Mah. 82041 Nolu Sk. Özeltek Güvenç Reh.ve Eğ.mer. Blok No: 13 İç Kapı No: 1 Şahinbey / Gaziantep"
+ },
+ {
+  "ad": "İlk Sevgi",
+  "tur": "rehab",
+  "ilce": "Şahinbey",
+  "tel": "",
+  "adres": "Kavaklık Mah. Mehmetçik Sk. Özel İlk Rehb. Merkezi Sitesi No: 21 İç Kapı No: 1 Şahinbey / Gaziantep"
+ }
+]

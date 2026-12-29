@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#24361f">
+<title>Fizyoterapist ilanları · Gaziantep</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='16' rx='14' ry='10' fill='%2393b84c'/%3E%3Cpath d='M3 16q13-7 26 0' stroke='%2324361f' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--koyu:#24361f;--metin:#2b3327;--soluk:#5d6756;--fistik:#a9cc5f;--fistik-acik:#e6f0cf;--kabuk:#8b3a55;--zemin:#f5f7ef;--kart:#fff;--cizgi:#d8dfca}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--metin);font:400 16px/1.5 Figtree,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.15;margin:0;text-wrap:balance}
+button,input,textarea,select{font:inherit;color:inherit}
+a{color:var(--kabuk)}
+:focus-visible{outline:3px solid var(--kabuk);outline-offset:2px}
+.kap{max-width:860px;margin:auto;padding:0 18px}
+header{background:var(--koyu);color:#f1f6e4;padding:30px 0 0}
+header h1{font-size:clamp(28px,7vw,44px);font-weight:700;max-width:17ch}
+#ozet{margin:12px 0 22px;color:#cfdcb8;max-width:56ch}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav button{border:0;background:none;color:#cfdcb8;padding:13px 15px;border-radius:10px 10px 0 0;font-weight:600;white-space:nowrap;cursor:pointer}
+nav button[aria-selected=true]{background:var(--zemin);color:var(--koyu)}
+main.kap{padding-top:24px;padding-bottom:70px}
+.suz{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.suz button{border:1px solid var(--cizgi);background:var(--kart);border-radius:99px;padding:10px 15px;min-height:44px;font-weight:500;cursor:pointer}
+.suz button[aria-pressed=true]{background:var(--fistik);border-color:var(--fistik);color:var(--koyu);font-weight:600}
+.liste{list-style:none;margin:0;padding:0;background:var(--kart);border:1px solid var(--cizgi);border-radius:14px}
+.liste>li{padding:18px;border-top:1px solid var(--cizgi)}
+.liste>li:first-child{border-top:0}
+.liste h3{font-size:19px;font-weight:700}
+.yer{margin:4px 0 0}.kucuk{color:var(--soluk);font-size:14px;margin:4px 0 0}
+.yeni{background:var(--kabuk);color:#fff;font:600 13px Figtree;border-radius:5px;padding:3px 7px;margin-left:7px;vertical-align:3px}
+.is{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+.d{display:inline-flex;align-items:center;min-height:44px;padding:0 15px;border-radius:9px;border:1px solid var(--cizgi);background:var(--kart);color:var(--metin);text-decoration:none;font-weight:600;cursor:pointer}
+.d:hover{border-color:var(--soluk)}
+.d.ana{background:var(--koyu);border-color:var(--koyu);color:#fff}
+.d.ana:hover{background:#344c2d}
+select.d{appearance:auto;padding:0 10px}
+.bos{background:var(--fistik-acik);border-radius:14px;padding:22px}
+.bos p{margin:8px 0 0;max-width:60ch}
+section>h2{font-size:25px;margin-bottom:8px}section>p{margin:0 0 18px;max-width:64ch}
+.ara{width:100%;padding:13px 15px;border:1px solid var(--cizgi);border-radius:10px;background:var(--kart);margin-bottom:14px}
+.form{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.form label{display:grid;gap:5px;font-weight:600;font-size:15px}.form .tam{grid-column:1/-1}
+.form input,.form textarea,.form select{font-weight:400;font-size:16px;padding:11px 12px;border:1px solid var(--cizgi);border-radius:9px;background:var(--kart);width:100%}
+#mektup{width:100%;min-height:330px;margin-top:20px;padding:18px;border:1px solid var(--cizgi);border-radius:12px;background:var(--kart);line-height:1.6}
+.diger{margin-top:34px}.diger h2{font-size:21px;margin-bottom:6px}
+[hidden]{display:none!important}
+@media(max-width:560px){.form{grid-template-columns:1fr}nav button{padding:13px 11px}}
+@media(prefers-reduced-motion:no-preference){.d,.suz button{transition:background .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<header><div class="kap">
+<h1>Gaziantep fizyoterapist ilanları</h1>
+<p id="ozet" aria-live="polite">İlanlar yükleniyor…</p>
+<nav role="tablist" aria-label="Bölümler">
+<button role="tab" data-s="ilan" aria-selected="true">İlanlar</button>
+<button role="tab" data-s="kurum" aria-selected="false">Kurumlar</button>
+<button role="tab" data-s="yazi" aria-selected="false">Ön yazı</button>
+<button role="tab" data-s="takip" aria-selected="false">Başvurularım</button>
+</nav></div></header>
+<main class="kap">
+<section id="ilan">
+<div class="suz" id="suz"></div>
+<div id="ilanlar"></div>
+<div class="diger"><h2>Bu sitelere ayrıca bak</h2>
+<p>Bunlar otomatik taramaya izin vermiyor. Aramayı açıp sitenin kendi iş alarmını kurarsan yeni ilanlar e-postana gelir.</p>
+<div class="is">
+<a class="d" target="_blank" rel="noopener" href="https://www.kariyer.net/is-ilanlari/gaziantep-fizyoterapist">Kariyer.net</a>
+<a class="d" target="_blank" rel="noopener" href="https://tr.indeed.com/jobs?q=fizyoterapist&l=Gaziantep">Indeed</a>
+<a class="d" target="_blank" rel="noopener" href="https://www.linkedin.com/jobs/search/?keywords=fizyoterapist&location=Gaziantep">LinkedIn</a>
+<a class="d" target="_blank" rel="noopener" href="https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx">İŞKUR</a>
+<a class="d" target="_blank" rel="noopener" href="https://kariyerkapisi.gov.tr/isealim">Kariyer Kapısı</a>
+</div></div>
+<p class="kucuk" id="kaynak" style="margin-top:26px"></p>
+</section>
+<section id="kurum" hidden>
+<h2>İlan beklemeden başvur</h2>
+<p>Gaziantep'te fizyoterapist çalıştırabilecek hastaneler ve merkezler. Telefonlar internetteki rehberlerden alındı, değişmiş olabilir.</p>
+<input class="ara" id="kara" type="search" placeholder="Kurum veya ilçe ara" aria-label="Kurum veya ilçe ara">
+<div class="suz" id="ksuz"></div><ul class="liste" id="kurumlar"></ul>
+</section>
+<section id="yazi" hidden>
+<h2>Ön yazı</h2>
+<p>Bilgilerini bir kez doldur, her kuruma göre yazı hazırlansın. Bilgilerin yalnız bu telefonda ya da bilgisayarda kalır.</p>
+<form class="form" id="form">
+<label>Ad soyad<input name="ad" autocomplete="name"></label>
+<label>Üniversite<input name="okul"></label>
+<label>Mezuniyet yılı<input name="yil" inputmode="numeric"></label>
+<label>Telefon<input name="tel" type="tel" autocomplete="tel"></label>
+<label class="tam">Deneyim<textarea name="deneyim" rows="2" placeholder="Örnek: 2 yıl boyunca bir rehabilitasyon merkezinde çocuk hastalarla çalıştım."></textarea></label>
+<label class="tam">Eğitim ve sertifikalar<input name="sertifika" placeholder="Örnek: manuel terapi, klinik pilates"></label>
+<label>Başvurulan kurum<input name="kurum"></label>
+<label>Kurum türü<select name="tur"><option value="rehab">Özel eğitim ve rehabilitasyon</option><option value="hastane">Hastane veya klinik</option><option value="pilates">Pilates veya spor merkezi</option><option value="bakim">Huzurevi veya evde bakım</option></select></label>
+</form>
+<textarea id="mektup" aria-label="Hazırlanan ön yazı"></textarea>
+<div class="is"><button class="d ana" id="kopya">Kopyala</button><a class="d" id="eposta">E-postada aç</a><a class="d" id="wp" target="_blank" rel="noopener">WhatsApp'ta aç</a></div>
+</section>
+<section id="takip" hidden>
+<h2>Başvurularım</h2>
+<p>İlanlarda ya da kurumlarda durum seçtiklerin burada toplanır. Liste yalnız bu cihazda saklanır.</p>
+<div id="takipler"></div>
+</section>
+</main>
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const oku=(k,v)=>{try{return JSON.parse(localStorage.getItem(k))??v}catch{return v}}, yaz=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const kucuk=s=>s.toLocaleLowerCase('tr'), guvenli=u=>/^https:\/\//.test(u)?u:'#';
+let V={ilanlar:[],kaynaklar:[]},K=[],takip=oku('takip',{}),bolge=null,ktur='hepsi',profil=oku('profil',{});
+const DURUM=['Başvurdum','Görüşmeye çağrıldım','Olumsuz','İlgilenmiyorum'], TUR={rehab:'Rehabilitasyon merkezi',hastane:'Hastane',pilates:'Pilates merkezi'};
+const BOLGE={antep:'Gaziantep',yakin:'Çevre iller',kamu:'Kamu',hepsi:'Tüm Türkiye'};
+const sec=b=>V.ilanlar.filter(i=>b=='hepsi'||(b=='kamu'?i.tur=='kamu':i.bolge==b));
+const gun=s=>new Date(s).toLocaleDateString('tr-TR',{day:'numeric',month:'long'});
+const durumSec=(id,ad,link)=>`<select class="d" data-durum="${esc(id)}" data-ad="${esc(ad)}" data-link="${esc(link)}" aria-label="${esc(ad)} başvuru durumu"><option value="">Durum seç</option>${DURUM.map(d=>`<option${takip[id]?.durum==d?' selected':''}>${d}</option>`).join('')}</select>`;
+const tahmin=s=>/hastane|klinik|clinic|poliklinik|tıp/.test(s=kucuk(s))?'hastane':/pilates|spor|fit|gym|spa/.test(s)?'pilates':/huzurevi|bakım/.test(s)?'bakim':'rehab';
+function ilanCiz(){
+  $('#suz').innerHTML=Object.entries(BOLGE).map(([k,a])=>`<button data-b="${k}" aria-pressed="${k==bolge}">${a} (${sec(k).length})</button>`).join('');
+  const l=sec(bolge).filter(i=>takip[i.id]?.durum!='İlgilenmiyorum');
+  $('#ilanlar').innerHTML=l.length?`<ul class="liste">${l.map(i=>`<li><h3>${esc(i.baslik)}${Date.now()-new Date(i.ilk)<2*864e5?'<span class="yeni">Yeni</span>':''}</h3>
+  <p class="yer">${esc([i.kurum,i.sehir].filter(Boolean).join(', '))}</p>${i.ozet?`<p class="kucuk">${esc(i.ozet)}</p>`:''}
+  <p class="kucuk">${i.son?`Son başvuru ${gun(i.son)}. `:''}${esc(i.kaynak)}, ${gun(i.ilk)} tarihinde bulundu</p>
+  <div class="is"><a class="d ana" target="_blank" rel="noopener" href="${esc(guvenli(i.link))}">İlanı aç</a>${i.tur=='kamu'?'':`<button class="d" data-yazi="${esc(i.kurum)}" data-tur="${tahmin(i.kurum)}">Ön yazı hazırla</button>`}${durumSec(i.id,i.kurum||i.baslik,i.link)}</div></li>`).join('')}</ul>`
+  :`<div class="bos"><h2>${bolge=='hepsi'?'Şu an ilan yok':BOLGE[bolge]+' için şu an açık ilan yok'}</h2><p>Yeni ilan çıkınca burada görünecek. Beklerken kurumlara doğrudan başvurabilirsin.</p><div class="is"><button class="d ana" data-git="kurum">Kurumları gör</button></div></div>`;
+}
+function kurumCiz(){
+  const q=kucuk($('#kara').value.trim());
+  $('#ksuz').innerHTML=[['hepsi','Hepsi'],['hastane','Hastaneler'],['rehab','Rehabilitasyon'],['pilates','Pilates']].map(([k,a])=>`<button data-k="${k}" aria-pressed="${k==ktur}">${a}</button>`).join('');
+  const l=K.filter(k=>(ktur=='hepsi'||k.tur==ktur)&&kucuk(k.ad+' '+k.ilce).includes(q));
+  $('#kurumlar').innerHTML=l.map(k=>{const h='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(k.ad+' '+(k.tur=='rehab'?'özel eğitim rehabilitasyon ':'')+k.ilce+' Gaziantep'),cep=/^\+905/.test(k.tel);
+  return `<li><h3>${esc(k.ad)}</h3><p class="kucuk">${esc([TUR[k.tur],k.ilce].filter(Boolean).join(', '))}</p>${k.adres?`<p class="kucuk">${esc(k.adres)}</p>`:''}
+  <div class="is">${k.basvuru?`<a class="d ana" target="_blank" rel="noopener" href="${esc(guvenli(k.basvuru))}">${k.tur=='pilates'?'Sitesini aç':'Başvuru sayfası'}</a>`:''}${k.tel?`<a class="d" href="tel:${esc(k.tel)}">Ara</a>`:''}${cep?`<a class="d" target="_blank" rel="noopener" href="https://wa.me/${k.tel.slice(1)}">WhatsApp</a>`:''}<a class="d" target="_blank" rel="noopener" href="${esc(h)}">Harita</a><button class="d" data-yazi="${esc(k.ad)}" data-tur="${k.tur}">Ön yazı hazırla</button>${durumSec('k:'+k.ad,k.ad,k.basvuru||h)}</div></li>`}).join('')||'<li>Aramana uyan kurum yok.</li>';
+}
+function takipCiz(){
+  const l=Object.entries(takip).sort((a,b)=>b[1].tarih.localeCompare(a[1].tarih));
+  $('#takipler').innerHTML=l.length?`<ul class="liste">${l.map(([id,t])=>`<li><h3>${esc(t.ad)}</h3><p class="kucuk">${esc(t.durum)}, ${gun(t.tarih)}</p><div class="is"><a class="d" target="_blank" rel="noopener" href="${esc(guvenli(t.link))}">Aç</a>${durumSec(id,t.ad,t.link)}</div></li>`).join('')}</ul>`:'<div class="bos"><h2>Henüz başvuru yok</h2><p>Bir ilana başvurunca yanındaki listeden “Başvurdum” seç.</p></div>';
+}
+const CUMLE={rehab:'Özel eğitim ve rehabilitasyon alanında, çocukların gelişimini aileyle birlikte ve düzenli takip ederek desteklemek istiyorum.',hastane:'Hastaların değerlendirilmesinde ve tedavi programlarının yürütülmesinde ekibinizle birlikte çalışmak istiyorum.',pilates:'Danışanların ihtiyacına uygun, güvenli egzersiz programları hazırlayarak ekibinizde yer almak istiyorum.',bakim:'Yaşlı ve bakım ihtiyacı olan kişilerin hareketliliğini ve günlük yaşamını desteklemek istiyorum.'};
+function mektup(){
+  const p=profil,n=s=>(s=s.trim())&&(/[.!?]$/.test(s)?s:s+'.');
+  const m=p.okul?`${p.okul} Fizyoterapi ve Rehabilitasyon bölümünden${p.yil?` ${p.yil} yılında`:''} mezun oldum.`:'Fizyoterapistim.';
+  $('#mektup').value=[p.kurum?`Sayın ${p.kurum} yetkilisi,`:'Sayın yetkili,',`Kurumunuzda fizyoterapist olarak çalışmak için başvuruyorum. ${m}`,p.deneyim?n(p.deneyim):'',p.sertifika?`Aldığım eğitimler ve sertifikalar: ${n(p.sertifika)}`:'',CUMLE[p.tur||'rehab'],'Uygun görürseniz görüşmeye gelmek isterim. Özgeçmişimi paylaşmaya hazırım.',['Saygılarımla,',p.ad,p.tel].filter(Boolean).join('\n')].filter(Boolean).join('\n\n');
+  baglar();
+}
+function baglar(){const t=encodeURIComponent($('#mektup').value);$('#eposta').href='mailto:?subject='+encodeURIComponent('Fizyoterapist iş başvurusu')+'&body='+t;$('#wp').href='https://wa.me/?text='+t}
+function formDoldur(){for(const e of $('#form').elements)if(e.name)e.value=profil[e.name]??(e.name=='tur'?'rehab':'');mektup()}
+function git(s){document.querySelectorAll('main>section').forEach(x=>x.hidden=x.id!=s);document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.s==s));if(s=='takip')takipCiz();scrollTo(0,0)}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.s)git(d.s);if(d.git)git(d.git);if(d.b){bolge=d.b;ilanCiz()}if(d.k){ktur=d.k;kurumCiz()}
+  if('yazi' in d){profil={...profil,kurum:d.yazi,tur:d.tur};yaz('profil',profil);formDoldur();git('yazi')}});
+document.addEventListener('change',e=>{const d=e.target.dataset;if(!('durum' in d))return;
+  if(e.target.value)takip[d.durum]={durum:e.target.value,ad:d.ad,link:d.link,tarih:new Date().toISOString()};else delete takip[d.durum];
+  yaz('takip',takip);if(!$('#takip').hidden)takipCiz();ilanCiz();kurumCiz()});
+$('#form').addEventListener('input',e=>{profil[e.target.name]=e.target.value;yaz('profil',profil);mektup()});
+$('#form').addEventListener('submit',e=>e.preventDefault());
+$('#mektup').addEventListener('input',baglar);$('#kara').addEventListener('input',kurumCiz);
+$('#kopya').addEventListener('click',async e=>{const b=e.target;try{await navigator.clipboard.writeText($('#mektup').value);b.textContent='Kopyalandı'}catch{$('#mektup').select();b.textContent='Metin seçildi, kopyala'}setTimeout(()=>b.textContent='Kopyala',2000)});
+formDoldur();
+const al=f=>fetch(f+'?'+Math.floor(Date.now()/6e5)).then(r=>{if(!r.ok)throw 0;return r.json()});
+al('kurumlar.json').then(k=>{K=k;kurumCiz()}).catch(()=>$('#kurumlar').innerHTML='<li>Kurum listesi açılamadı. Sayfayı yenile.</li>');
+al('ilanlar.json').then(v=>{V=v;const n=sec('antep').length,y=sec('yakin').length,eski=Date.now()-new Date(v.guncelleme)>36*36e5;
+  bolge=n?'antep':y?'yakin':'hepsi';
+  $('#ozet').textContent=`${n?`Gaziantep'te ${n} açık ilan var.`:`Gaziantep'te şu an açık ilan yok, çevre illerde ${y} ilan var.`} Son tarama: ${new Date(v.guncelleme).toLocaleString('tr-TR',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}.${eski?' Liste bir süredir yenilenmedi.':''}`;
+  $('#kaynak').textContent='Taranan siteler: '+v.kaynaklar.map(k=>k.ad+(k.ok?'':' (son taramada okunamadı)')).join(', ')+'.';ilanCiz()})
+ .catch(()=>{$('#ozet').textContent='İlanlar açılamadı. İnternetini kontrol edip sayfayı yenile.'});
+</script>
+</body></html>
